@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>一百零八面神禁</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="world"></canvas>
+
+      <aside class="scroll-title" aria-label="一百零八面神禁">
+        <span>一百零八面神禁</span>
+      </aside>
+
+      <section class="verse" aria-label="空间阵法铭文">
+        <p>旧时代神祇的封禁阵法，</p>
+        <p>将一百零八个空间折叠起来形成禁制。</p>
+        <p>随着阵法运行，一百零八面层叠变化，</p>
+        <p>时而是广袤森林，时而是炎热大漠，</p>
+        <p>时而是海浪滔天，时而又是浩瀚星空。</p>
+        <p>每一面都宛如一个完整的小世界，</p>
+        <p>无数神祇神通隐藏其中，</p>
+        <p>不断向被困者发动袭击。</p>
+      </section>
+
+      <div class="hud" aria-label="阵法控制台">
+        <div class="sigil" aria-hidden="true">阵</div>
+        <div class="mode-tabs" role="tablist" aria-label="空间状态">
+          <button class="mode" data-mode="forest" title="广袤森林">森</button>
+          <button class="mode" data-mode="desert" title="炎热大漠">漠</button>
+          <button class="mode active" data-mode="ocean" title="海浪滔天">海</button>
+          <button class="mode" data-mode="stars" title="浩瀚星空">星</button>
+        </div>
+        <label>
+          <span>折叠</span>
+          <input id="fold" type="range" min="0" max="1" value="0.64" step="0.01" />
+        </label>
+        <label>
+          <span>袭击</span>
+          <input id="strike" type="range" min="0" max="1" value="0.42" step="0.01" />
+        </label>
+        <label class="toggle">
+          <input id="orbit" type="checkbox" checked />
+          <span>游移</span>
+        </label>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
